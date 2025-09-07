@@ -30,7 +30,7 @@ const WalletContextProvider = ({ children }: { children: ReactNode }) => {
                 <WalletMultiButton />
               </div>
             </header>
-            <main>{children}</main>
+            <main className="p-5">{children}</main>
           </div>
         </WalletModalProvider>
       </WalletProvider>
